@@ -97,7 +97,7 @@ Existen decenas de índices, entre los que destacan el Índice Dow Jones de Sost
 - Índice seleccionado y empresa tecnológica vinculada.
 - Resumen del artículo encontrado.
 - Reflexión personal: ¿qué papel crees que debe jugar la informática en la sostenibilidad empresarial?
-- Entrega el documento en formato PDF con el siguiente nombre: tuNombre_Apellido1_Apellido2_UT1A4.pdf**
+- Entrega el documento en formato PDF con el siguiente nombre: tuNombre_Apellido1_Apellido2_UT1A4.pdf
 
 ## 8. Rúbrica
 
