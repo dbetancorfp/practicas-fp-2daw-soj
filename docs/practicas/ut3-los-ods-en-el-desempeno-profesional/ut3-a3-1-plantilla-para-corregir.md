@@ -1,5 +1,7 @@
 # UT3-A3.1 - Plantilla para corregir
 
+<a class="md-button md-button--primary" href="ut3-a3-1-plantilla-para-corregir.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 **Nombre y apellidos:** ____________________________________  
 **Grupo:** ____________  **Fecha:** ____________
 

@@ -1,5 +1,7 @@
 # UT3-A3.2 - RECURSO- Banco medidas sostenibles
 
+<a class="md-button md-button--primary" href="ut3-a3-2-recurso-banco-medidas-sostenibles.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 Puedes seleccionar o adaptar estas medidas si son compatibles con los datos y límites de tu caso. No copies una medida sin explicar cómo se aplicaría.
 
 | Área | Medidas posibles | Comprobación de mejora |

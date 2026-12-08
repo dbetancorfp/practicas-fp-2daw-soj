@@ -1,5 +1,7 @@
 # UT3-A3.1-DOSSIER-EMPRESA-caso-1
 
+<a class="md-button md-button--primary" href="ut3-a3-1-dossier-empresa-caso-1.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## Situación
 
 El IES Horizonte cuenta con un aula informática de 24 puestos utilizada de 08:00 a 14:00. La persona responsable de sistemas puede dedicar seis horas al mes a mejoras no urgentes. El presupuesto inicial disponible es de 600 €.

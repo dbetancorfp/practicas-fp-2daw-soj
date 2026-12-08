@@ -1,5 +1,7 @@
 # UT3-A3.1 - RECURSO - Ficha ODS-TIC
 
+<a class="md-button md-button--primary" href="ut3-a3-1-recurso-ficha-ods-tic.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 | ODS | Relación con el trabajo de sistemas | Ejemplos de acciones |
 |---|---|---|
 | **ODS 4. Educación de calidad** | Las personas usuarias y el personal técnico necesitan competencias para utilizar la tecnología de forma segura y responsable. | Formación breve, guía de incidencias, buenas prácticas de apagado, reciclaje o contraseñas. |

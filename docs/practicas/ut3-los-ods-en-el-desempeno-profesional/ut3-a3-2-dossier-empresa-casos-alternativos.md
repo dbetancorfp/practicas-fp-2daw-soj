@@ -1,5 +1,7 @@
 # UT3-A3.2 - DOSSIER EMPRESA - casos alternativos
 
+<a class="md-button md-button--primary" href="ut3-a3-2-dossier-empresa-casos-alternativos.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 **Uso docente:** imprime o distribuye un único caso por estudiante. Puede alternarse A/B/C/D por filas para reducir respuestas idénticas.
 
 ## Caso A — Consumo energético
