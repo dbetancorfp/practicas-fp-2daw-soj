@@ -7,7 +7,7 @@
 ??? abstract "UT02 - La meta de la sostenibilidad, los retos ambientales · 2 actividades"
 
 	- [UT2-A1 - Energías del futuro son todas las renovables](practicas/ut2-las-meta-de-la-sostenibilidad-los-retos-ambientales-ods/ut2-a1-energias-del-futuro-son-todas-las-renovables-la-solucion.md) · [Descargar PDF](practicas/ut2-las-meta-de-la-sostenibilidad-los-retos-ambientales-ods/ut2-a1-energias-del-futuro-son-todas-las-renovables-la-solucion.pdf)
-	- [UT2-A2 - Alianzas para el desarrollo sostenible - ODS 17](practicas/ut2-las-meta-de-la-sostenibilidad-los-retos-ambientales-ods/ut2-a2-alianzas-para-el-desarrollo-sostenible-ODS-17-alumno.md) · [Descargar PDF](practicas/ut2-las-meta-de-la-sostenibilidad-los-retos-ambientales-ods/ut2-a2-alianzas-para-el-desarrollo-sostenible-ODS-17-alumno.pdf)
+	- [UT2-A2 - Alianzas para el desarrollo sostenible - ODS 17](practicas/ut2-las-meta-de-la-sostenibilidad-los-retos-ambientales-ods/ut2-a2-alianzas-para-el-desarrollo-sostenible-ods-17-alumno.md) · [Descargar PDF](practicas/ut2-las-meta-de-la-sostenibilidad-los-retos-ambientales-ods/ut2-a2-alianzas-para-el-desarrollo-sostenible-ods-17-alumno.pdf)
 
 ??? abstract "UT03 - Los ODS en el desempeño profesional · 2 actividades"
 
