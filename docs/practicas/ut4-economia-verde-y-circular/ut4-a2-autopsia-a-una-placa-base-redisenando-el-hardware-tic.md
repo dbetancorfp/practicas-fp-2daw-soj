@@ -1,5 +1,7 @@
 # UT4-A2 - Autopsia a una Placa Base: Rediseñando el hardware TIC
 
+<a class="md-button md-button--primary" href="ut4-a2-autopsia-a-una-placa-base-redisenando-el-hardware-tic.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje

@@ -1,5 +1,7 @@
 # UT4-A1 - Dilemas circulares decisiones difíciles en tecnología
 
+<a class="md-button md-button--primary" href="ut4-a1-dilemas-circulares-decisiones-dificiles-en-tecnologia.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje

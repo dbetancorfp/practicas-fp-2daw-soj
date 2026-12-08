@@ -1,4 +1,7 @@
 # UT1-A2 - Cuestiones varias
+
+<a class="md-button md-button--primary" href="ut1-a2-cuestiones-varias.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
@@ -13,16 +16,16 @@ Dimensiones ASG: ambiental, social y de gobernanza.
 a) Se ha descrito el concepto de sostenibilidad, estableciendo los marcos internacionales asociados al desarrollo sostenible.
 b) Se han identificado los asuntos ambientales, sociales y de gobernanza que influyen en el desarrollo sostenible de las organizaciones empresariales.
 
-# 2. Agrupamiento
+## 2. Agrupamiento
 Individual
 
-# 3. Contexto
+## 3. Contexto
 En el departamento de sostenibilidad de tu organización quieren comprobar que todo el equipo maneja el vocabulario y los marcos básicos de la sostenibilidad antes de abordar proyectos más complejos. Para ello te piden que investigues y respondas a una batería de cuestiones sobre el concepto de desarrollo sostenible, los marcos internacionales y las dimensiones económica, ambiental y social.
 
-# 4. Objetivo de la actividad
+## 4. Objetivo de la actividad
 El alumno debe **investigar** y **responder** con rigor cuestiones sobre el concepto de sostenibilidad, los marcos internacionales asociados y las dimensiones del desarrollo sostenible.
 
-# 5. Enunciado de la actividad
+## 5. Enunciado de la actividad
 Tarea: Investiga y contesta sobre las siguientes cuestiones
 
 1.  Nombra tres ODS donde la dimensión económica es predominante.
@@ -142,18 +145,18 @@ Tarea: Investiga y contesta sobre las siguientes cuestiones
 </tbody>
 </table>
 
-# 6. Material proporcionado al alumnado
+## 6. Material proporcionado al alumnado
 
 - Resumen de la UD01: concepto de sostenibilidad, Agenda 2030 y ODS, y dimensiones ASG.
 - Acceso a internet para investigar las cuestiones abiertas.
 
-# 7. Entrega
+## 7. Entrega
 
 - Documento con las respuestas a todas las cuestiones, numeradas como en el enunciado.
 - Formato del documento: pdf.
 - **Nombre del fichero: tuNombre_Apellido1_Apellido2_UT1-A2.pdf**
 
-# 8. Rúbrica
+## 8. Rúbrica
 
 |          |         |            |             |
 |-------|-------|---------|-----------|

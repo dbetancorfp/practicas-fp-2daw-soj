@@ -1,5 +1,8 @@
 # UT1-A3 - Mapa de grupos de interés y riesgos-oportunidades ASG
- ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
+
+<a class="md-button md-button--primary" href="ut1-a3-mapa-de-grupos-de-interes-y-riesgos-oportunidades-asg.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
+## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
 RA1. Identifica los aspectos ambientales, sociales y de gobernanza (ASG) relativos a la sostenibilidad teniendo en cuenta el concepto de desarrollo sostenible y los marcos internacionales que contribuyen a su consecución.
@@ -12,16 +15,16 @@ Marcos y estándares internacionales: GRI, CSRD, SASB.
 b) Se han identificado los asuntos ambientales, sociales y de gobernanza que influyen en el desarrollo sostenible de las organizaciones empresariales.
 d) Se ha analizado la importancia de identificar los aspectos ASG más relevantes para los grupos de interés de las organizaciones relacionándolos con los riesgos y oportunidades que suponen para la propia organización
 
-# 2. Agrupamiento
+## 2. Agrupamiento
 Individual
 
-# 3. Contexto
+## 3. Contexto
 Formas parte del equipo de sostenibilidad de una organización que quiere entender a quién afectan sus decisiones y qué asuntos ambientales, sociales y de gobernanza (ASG) debe priorizar. Antes de plantear acciones, te piden un mapa de sus grupos de interés con los riesgos y oportunidades asociados, alineado con la lógica de los marcos internacionales de información en sostenibilidad como la CSRD.
 
-# 4. Objetivo de la actividad
+## 4. Objetivo de la actividad
 El alumno debe identificar al menos cinco grupos de interés de una organización, asociar a cada uno un aspecto ASG relevante, analizar el riesgo y la oportunidad que supone para la organización, priorizar los tres aspectos más materiales con una justificación razonada y relacionar el enfoque con marcos como la CSRD.
 
-# 5. Enunciado de la actividad
+## 5. Enunciado de la actividad
 
 **Tarea:** Elige una organización real o ficticia (puede ser del sector TIC o de cualquier otro sector productivo, dado el carácter transversal de este módulo) sobre la que tengas o puedas buscar información pública.
 
@@ -35,19 +38,19 @@ El alumno debe identificar al menos cinco grupos de interés de una organizació
 
 5\. **Conclusión:** redacta una reflexión breve sobre por qué las organizaciones prestan cada vez más atención a sus grupos de interés a la hora de tomar decisiones de sostenibilidad, y qué relación tiene esto con marcos como la CSRD.
 
-# 6. Material proporcionado al alumnado
+## 6. Material proporcionado al alumnado
 
 - Ordenador con conexión a internet y procesador de textos u hoja de cálculo para elaborar la tabla.
 - Información pública de la organización elegida: página web corporativa, memoria o informe de sostenibilidad, noticias de prensa.
 - Apuntes de la unidad sobre dimensiones ASG (ambiental, social y de gobernanza) y marcos y estándares internacionales (GRI, CSRD, SASB).
 
-# 7. Entrega
+## 7. Entrega
 
 - Documento con una tabla (grupo de interés · aspecto ASG · riesgo · oportunidad) y la priorización razonada de los tres aspectos ASG más relevantes, más la conclusión (máximo 2 páginas).
 - Formato del documento: PDF.
 - Nombre del fichero: tuNombre_Apellido1_Apellido2_UT1A3.pdf
 
-# 8. Rúbrica
+## 8. Rúbrica
 
 | Criterio | Excelente | Bien | Suficiente | Insuficiente |
 | :--- | :--- | :--- | :--- | :--- |

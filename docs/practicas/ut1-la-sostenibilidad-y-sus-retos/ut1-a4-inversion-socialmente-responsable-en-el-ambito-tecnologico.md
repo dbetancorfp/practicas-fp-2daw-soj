@@ -1,31 +1,33 @@
 # UT1-A4 - Inversión socialmente responsable en el ámbito tecnológico
 
+<a class="md-button md-button--primary" href="ut1-a4-inversion-socialmente-responsable-en-el-ambito-tecnologico.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
 RA1. Identifica los aspectos ambientales, sociales y de gobernanza (ASG) relativos a la sostenibilidad teniendo en cuenta el concepto de desarrollo sostenible y los marcos internacionales que contribuyen a su consecución.
 
-## Contenido
+### Contenido
 Inversión socialmente responsable (ISR).
 Analistas, índices y agencias de sostenibilidad.
 
-## Criterios de evaluación
+### Criterios de evaluación
 e) Se han identificado los principales estándares de métricas para la evaluación del desempeño en sostenibilidad y su papel en la rendición de cuentas que marca la legislación vigente y las futuras regulaciones en desarrollo.
 f) Se ha descrito la inversión socialmente responsable y el papel de los analistas, inversores, agencias e índices de sostenibilidad en el fomento de la sostenibilidad.
 
-# 2. Agrupamiento
+## 2. Agrupamiento
 
 Individual
 
-# 3. Contexto
+## 3. Contexto
 
 Trabajas en el área de análisis de sostenibilidad de una entidad que asesora inversiones. Un cliente quiere saber qué empresas del sector tecnológico y de servicios informáticos forman parte de índices de sostenibilidad y qué iniciativas de inversión responsable desarrollan, para valorar si encajan en una cartera de inversión socialmente responsable (ISR).
 
-# 4. Objetivo de la actividad
+## 4. Objetivo de la actividad
 
 El alumno debe investigar un índice de sostenibilidad y una empresa tecnológica vinculada a él, analizar una iniciativa concreta de inversión responsable de esa compañía y explicar su relación con los criterios ASG y su influencia en el ámbito de las tecnologías de la información, cerrando con una reflexión personal sobre el papel de la informática en la sostenibilidad empresarial.
 
-# 5. Enunciado de la actividad
+## 5. Enunciado de la actividad
 <div>
 <img src="UT1-A4 - Inversión socialmente responsable en el ámbito tecnológico_media/Pictures/10000000000002CF0000013DF9AEDD0D.png" style="width:17cm;height:7.495cm" alt=" " />
 </div>
@@ -52,7 +54,7 @@ En detalle, ASG significa:
 
   Video: https://www.youtube.com/watch?v=bJgMM31wiRs&time_continue=5&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fwww3.gobiernodecanarias.org%2F
 
-## 5.1. Índices de sostenibilidad
+### 5.1. Índices de sostenibilidad
 
 Los índices de sostenibilidad son índices bursátiles que atienden los aspectos ASG de las empresas.
 
@@ -64,7 +66,7 @@ De esta manera, se muestra públicamente qué empresas están implicadas efectiv
 
 Existen decenas de índices, entre los que destacan el Índice Dow Jones de Sostenibilidad (DJSI, por las siglas en inglés), que se centra en un cierto número de empresas que cotizan en bolsa, el Índice FTSE4Good, que se elabora a partir de información pública de las empresas, y el Índice FTSE4Good IBEX, que analiza las empresas españolas del Ibex 35.
 
-## 5.2. Ejercicio:
+### 5.2. Ejercicio:
 
 ####  **Búsqueda de un índice de sostenibilidad:** 
 
@@ -73,7 +75,7 @@ Existen decenas de índices, entre los que destacan el Índice Dow Jones de Sost
 - c\) Indica qué criterios de sostenibilidad se usan para seleccionar a las empresas.
 - d\) Señala la empresa escogida y su vinculación con la informática o las telecomunicaciones (ej.: Indra, Telefónica).
 
-## **Artículo sobre inversión responsable:**
+### **Artículo sobre inversión responsable:**
 
 **AUDIOVISUAL. Puedes consultar este podcast de la Comisión Nacional del Mercado de Valores sobre la Inversión Socialmente Responsable. ** [ **https://www.ivoox.com/inversion-sostenible-audios-mp3_rf_108966925_1.html** ](https://www.ivoox.com/inversion-sostenible-audios-mp3_rf_108966925_1.html)
 
@@ -82,14 +84,14 @@ Existen decenas de índices, entre los que destacan el Índice Dow Jones de Sost
 -  **c) Explica qué relación tiene la iniciativa con los criterios ASG (Ambientales, Sociales y de Gobernanza).**
 -  **d) Comenta cómo podría influir esta inversión en el ámbito de las tecnologías de la información (ej.: eficiencia energética en centros de datos, impulso de la economía digital sostenible, reducción de residuos tecnológicos, etc.).**
 
-# 6. Material proporcionado al alumnado
+## 6. Material proporcionado al alumnado
 
 - Ordenador con conexión a internet.
 - Apuntes sobre criterios ASG, calificaciones de sostenibilidad e índices de sostenibilidad, incluidos en el enunciado.
 - Vídeo de la clasificación Sustainalytics y podcast de la CNMV sobre inversión socialmente responsable (enlaces en el enunciado).
 - Páginas oficiales de los índices de sostenibilidad y de las empresas (por ejemplo, FTSE4Good, MSCI Europe ESG Leaders o IBEX ESG), y prensa digital o blogs especializados para localizar el artículo.
 
-# 7. Entrega
+## 7. Entrega
 - Redacta un documento estructurado con todos los apartados anteriores   y además:
 - Introducción: qué es la inversión socialmente responsable.
 - Índice seleccionado y empresa tecnológica vinculada.
@@ -97,7 +99,7 @@ Existen decenas de índices, entre los que destacan el Índice Dow Jones de Sost
 - Reflexión personal: ¿qué papel crees que debe jugar la informática en la sostenibilidad empresarial?
 - Entrega el documento en formato PDF con el siguiente nombre: tuNombre_Apellido1_Apellido2_UT1A4.pdf**
 
-# 8. Rúbrica
+## 8. Rúbrica
 
 | Criterio | Excelente | Bien | Suficiente | Insuficiente |
 | :--- | :--- | :--- | :--- | :--- |

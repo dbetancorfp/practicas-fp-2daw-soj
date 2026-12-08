@@ -32,33 +32,33 @@ RA3. Establece la aplicación de criterios de sostenibilidad en el desempeño pr
 </tbody>
 </table>
 
-## Contenido
+### Contenido
 Ejemplos en el sector tecnológico y digital.
 ODS vinculados al sector TIC y productivo.
 
-## Criterios de evaluación
+### Criterios de evaluación
 a) Se han identificado los ODS más relevantes para la actividad profesional que realiza.
 c) Se han identificado las acciones necesarias para atender algunos de los retos ambientales y sociales desde la actividad profesional y el entorno personal.
 
-# 2. Agrupamiento
+## 2. Agrupamiento
 
 Individual
 
-# 3. Contexto
+## 3. Contexto
 
 Tu perfil profesional forma parte de la respuesta a los retos de la Agenda 2030. Antes de incorporarte a un proyecto, tu responsable te pide que identifiques qué Objetivos de Desarrollo Sostenible te afectan más y cómo puede contribuir tu trabajo a cada uno.
 
-# 4. Objetivo de la actividad
+## 4. Objetivo de la actividad
 
 El alumno debe **elegir** cinco ODS relevantes para su profesión, **explicar** en qué consisten y **relacionar** al menos tres de ellos con tareas o proyectos profesionales concretos del sector tecnológico.
 
-# 5. Enunciado de la actividad
+## 5. Enunciado de la actividad
 
 UT3-A1 Contribución de la Informática a los ODS
 
-## Enunciado de la actividad
+### Enunciado de la actividad
 
-## 1. Exploración de los 17 ODS
+### 1. Exploración de los 17 ODS
 
 1.  **Lista y Selección**
 
@@ -76,7 +76,7 @@ UT3-A1 Contribución de la Informática a los ODS
     - **ODS 7. Energía Asequible y No Contaminante**  
       Contribución: Diseñar centros de datos con arquitecturas de bajo consumo, emplear algoritmos que optimicen el uso de energía y desarrollar software para monitorización de consumo en tiempo real.
 
-## 2. Relación con Actividad Profesional Concreta
+### 2. Relación con Actividad Profesional Concreta
 
 Elige **al menos tres** de los ODS seleccionados y asócialos con una tarea o proyecto real en el ámbito de la Informática:
 
@@ -86,19 +86,19 @@ Elige **al menos tres** de los ODS seleccionados y asócialos con una tarea o pr
 | ODS 12 | Implementar sistemas de reciclaje y reacondicionamiento de equipos informáticos en empresas |
 | ODS 13 | Crear software de simulación climática para modelar escenarios de emergencia                |
 
-# 6. Material proporcionado al alumnado
+## 6. Material proporcionado al alumnado
 
 - Descripción oficial de los 17 ODS (accesible en internet).
 - Resumen de la UD02: ejemplos en el sector tecnológico y digital.
 - Ejemplo de formato de respuesta y de tabla ODS - actividad profesional (incluidos en el enunciado).
 
-# 7. Entrega
+## 7. Entrega
 
 - Documento con los cinco ODS elegidos, su reflexión personal y la tabla que asocia al menos tres de ellos con una actividad profesional concreta.
 - Formato del documento: pdf.
 - **Nombre del fichero: tuNombre_Apellido1_Apellido2_UT3-A1.pdf**
 
-# 8. Rúbrica
+## 8. Rúbrica
 
 
 | Criterio | Excelente | Bien | Suficiente | Insuficiente |

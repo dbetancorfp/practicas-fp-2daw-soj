@@ -1,5 +1,7 @@
 # UT1-A1 - Explorando los Objetivos de Desarrollo Sostenible - Presentación y explicación individual
 
+<a class="md-button md-button--primary" href="ut1-a1-explorando-los-objetivos-de-desarrollo-sostenible-presentacion-y-explicacion-individual.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
@@ -11,13 +13,13 @@ Agenda 2030 y Objetivos de Desarrollo Sostenible (ODS).
 ### Criterios de evaluación
 c) Se han relacionado los Objetivos de Desarrollo Sostenible (ODS) con su importancia para la consecución de la Agenda 2030.          
 
-# 2. Agrupamiento
+## 2. Agrupamiento
 Individual
 
-# 3. Contexto
+## 3. Contexto
 Trabajas en el departamento de sostenibilidad de una organización que quiere implicar a toda la plantilla en el conocimiento de la Agenda 2030. Te han pedido que prepares y expongas, de forma individual, una breve presentación sobre uno de los 17 Objetivos de Desarrollo Sostenible (ODS) para el resto del equipo.
 
-# 4. Objetivo de la actividad
+## 4. Objetivo de la actividad
 
 El alumno debe elegir uno de los 17 ODS, explicarlo con claridad, ejemplificarlo con casos reales, identificar sus metas e indicadores principales y exponerlo oralmente ante el grupo, aportando además una reflexión personal.
 
@@ -57,12 +59,12 @@ Estas fuentes contienen toda la información oficial para consulta, descarga y s
 
 Mapa de los ODS y por países: [https://datatopics.worldbank.org/sdgatlas/?lang=es](https://datatopics.worldbank.org/sdgatlas/?lang=es)
 
-# 5. Enunciado de la actividad
+## 5. Enunciado de la actividad
 
 **Consigna:**
 Cada alumno elegirá uno de los 17 ODS (por ejemplo, ODS 5: Igualdad de género, ODS 13: Acción por el clima…). Deberán preparar una presentación oral/visual (puede ser PowerPoint, Canva, Prezi, etc.) con el siguiente contenido:
 
-## Estructura del trabajo
+### Estructura del trabajo
 
 1.  **Título del ODS y reto elegido**
 
@@ -87,26 +89,26 @@ Cada alumno elegirá uno de los 17 ODS (por ejemplo, ODS 5: Igualdad de género,
 6.  **Reflexión personal**
     - Breve reflexión sobre la relevancia de ese reto para la sociedad y propuestas o ideas propias para contribuir a la solución.
 
-## Indicaciones adicionales
+### Indicaciones adicionales
 - En la presentación (próximo día de tutoría presencial obligatoria), cada alumno expondrá su trabajo en 3-5 minutos.
 - Se recomienda añadir imágenes, gráficos o infografías propias o de fuentes fiables.
 
-## Aclaraciones para la tarea
+### Aclaraciones para la tarea
 - Cada alumno o alumna se encargará de profundizar y explicar un Objetivo de Desarrollo Sostenible (ODS) concreto, de manera ordenada y consecutiva en la presentación.
 - Cada alumno/a debe preparar y explicar la parte correspondiente a su ODS asignado (explicación, ejemplos, metas e indicadores). Se debe indicar en la presentación el nombre del alumno o alumna que ha hecho el ODS.
 - Se recomienda ensayar el orden de presentación para que cada uno/a hable en su turno y los contenidos fluyan coherentemente.
 
-# 6. Material proporcionado al alumnado
+## 6. Material proporcionado al alumnado
 - Ordenador con conexión a internet y software de presentación (PowerPoint, Canva, Prezi u otro).
 
-# 7. Entrega
+## 7. Entrega
 
 - Presentación oral/visual individual (PowerPoint, Canva, Prezi u otro), expuesta en el aula el día de tutoría presencial indicado.
 - Duración de la exposición: 3 a 5 minutos por alumno o alumna.
 - Debe indicarse en la presentación el nombre del alumno o alumna.
 - Nombre del fichero: tuNombre_Apellido1_Apellido2_UT1A1 (con la extensión del formato de presentación usado).
 
-# 8. Rúbrica
+## 8. Rúbrica
 
 |           |            |            |            |          |
 |--------|---------|---------|---------|--------|

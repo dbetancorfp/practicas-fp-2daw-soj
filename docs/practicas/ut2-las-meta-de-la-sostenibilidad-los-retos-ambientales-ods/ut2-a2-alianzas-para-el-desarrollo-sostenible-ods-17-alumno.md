@@ -1,5 +1,7 @@
 # UT2-A2 Alianzas para el desarrollo sostenible (ODS 17)                                                                                                                                                                                   
-                                                                                                                                                                                                                        
+
+<a class="md-button md-button--primary" href="ut2-a2-alianzas-para-el-desarrollo-sostenible-ods-17-alumno.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## Resultado de aprendizaje, contenido y criterios de evaluación                                                                                                                                                                            
                                                                                                                                                                                                                         
 ### Resultado de aprendizaje                                                                                                                                                                                                                 

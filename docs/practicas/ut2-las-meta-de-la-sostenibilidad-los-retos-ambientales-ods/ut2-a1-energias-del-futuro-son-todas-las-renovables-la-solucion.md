@@ -1,5 +1,6 @@
 # UT2-A1 - Energías del futuro son todas las renovables la solución
 
+<a class="md-button md-button--primary" href="ut2-a1-energias-del-futuro-son-todas-las-renovables-la-solucion.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
 
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
@@ -17,23 +18,23 @@ b) Se han relacionado los retos ambientales y sociales con el desarrollo de la a
 c) Se ha analizado el efecto de los impactos ambientales y sociales sobre las personas y los sectores productivos.</br>
 d) Se han identificado las medidas y acciones encaminadas a minimizar los impactos ambientales y sociales.
 
-# 2. Agrupamiento
+## 2. Agrupamiento
 
 En grupo
 
-# 3. Contexto
+## 3. Contexto
 
 Se debate en tu localidad la instalación de un gran parque de energías renovables. Unas voces defienden que las renovables son la única solución y otras alertan de los impactos de su instalación. El grupo prepara los argumentos para un debate en clase entre ambas posturas.
 
-# 4. Objetivo de la actividad
+## 4. Objetivo de la actividad
 
 El alumno debe **conocer** las principales fuentes de energía renovable, **analizar** sus ventajas, desventajas e impacto en el territorio y **argumentar** una postura fundamentada en un debate.
 
-# 5. Enunciado de la actividad
+## 5. Enunciado de la actividad
 
 UT2-A1 Energías del futuro son todas las renovables la solución
 
-## Enunciado de la actividad
+### Enunciado de la actividad
 
 El objetivo es conocer las principales fuentes de energía renovable, analizando sus ventajas, desventajas e impacto en el territorio a través de un debate.
 
@@ -73,17 +74,17 @@ El grupo se dividirá en dos posturas:
 - **A favor**: Defender la instalación masiva de energías renovables como única solución. 
 - **En contra** (o con matices): Argumentar sobre los impactos negativos (sociales, económicos, ambientales) de su instalación y proponer un modelo más planificado.
 
-# 6. Material proporcionado al alumnado
+## 6. Material proporcionado al alumnado
 
 - Vídeos sobre energías renovables, su impacto, la energía geotérmica, la mareomotriz y el hidrógeno verde (enlaces en el enunciado).
 - Resumen de la UD02: retos ambientales y sociales e impactos sobre las personas y los sectores productivos.
 
-# 7. Entrega
+## 7. Entrega
 
 - Documento pdf con las cuestiones del documento preparatorio con el nombre nombre_apellido1_apellido2_UT2-A1
 - Participación activa en el debate en clase.
 
-# 8. Rúbrica
+## 8. Rúbrica
 
 |                                                                     |                                                                                                                                                                                                                                                                                                     |                                                                                                                                                  |                                                                                                                                |                                                                                                    |
 |---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
